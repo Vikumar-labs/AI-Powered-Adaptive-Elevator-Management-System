@@ -1,6 +1,6 @@
 ## 🎥 Live Working Demonstration
 
-[▶ Watch the Project Demo](https://github.com/Vikumar-labs/AI-Powered-Adaptive-Elevator-Management-System/tree/main/Demmo%20Video%20)
+[▶ Watch the Project Demo]()
 
 # AI-Powered-Adaptive-Elevator-Management-System
 # AI-Powered Adaptive Elevator Management System
