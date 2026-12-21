@@ -1,9 +1,7 @@
 ## 🎥 Live Working Demonstration
 
-[![Watch Demo](docs/demo_thumbnail.png)]
-## 🎥 Live Working Demonstration
+[▶ Watch the Project Demo](https://github.com/Vikumar-labs/AI-Powered-Adaptive-Elevator-Management-System/tree/main/Demmo%20Video%20)
 
-[View Demo Video](Demo%20Video/)
 # AI-Powered-Adaptive-Elevator-Management-System
 # AI-Powered Adaptive Elevator Management System
 An intelligent elevator management prototype that combines computer vision, embedded systems and motor control to verify passenger presence and improve elevator allocation in multi-floor buildings.
