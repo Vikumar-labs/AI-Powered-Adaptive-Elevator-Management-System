@@ -4,6 +4,8 @@
 
 [🔬 ➤ Click To View PROTOTYPE,TESTING & RESULTS](https://github.com/Vikumar-labs/AI-Powered-Adaptive-Elevator-Management-System/tree/main/Prototype%20Images)
 
+🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**]()
+
 # AI-Powered-Adaptive-Elevator-Management-System
 # AI-Powered Adaptive Elevator Management System
 An intelligent elevator management prototype that combines computer vision, embedded systems and motor control to verify passenger presence and improve elevator allocation in multi-floor buildings.
