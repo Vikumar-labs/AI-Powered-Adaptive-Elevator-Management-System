@@ -1,8 +1,8 @@
-## 🎥 Live Working Demonstration
+## 🎥 Project Resources
 
-[▶ ➤Click to Watch the Project Demo (https://github.com/Vikumar-labs/AI-Powered-Adaptive-Elevator-Management-System/tree/main/Demo%20Video)
+▶️ [**Click to Watch the Live Working Demonstration**](https://github.com/Vikumar-labs/AI-Powered-Adaptive-Elevator-Management-System/tree/main/Demo%20Video)
 
-🔬 ➤ Click To View PROTOTYPE,TESTING & RESULTS(https://github.com/Vikumar-labs/AI-Powered-Adaptive-Elevator-Management-System/tree/main/Prototype%20Images)
+🔬 [**Click to View Prototype Images, Testing & Results**](https://github.com/Vikumar-labs/AI-Powered-Adaptive-Elevator-Management-System/tree/main/Prototype%20Images)
 
 🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**](https://github.com/Vikumar-labs/AI-Powered-Adaptive-Elevator-Management-System/tree/main/Prototype%20Images)
 
