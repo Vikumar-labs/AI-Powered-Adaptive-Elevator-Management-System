@@ -5,7 +5,7 @@ An intelligent elevator management prototype that combines computer vision, embe
 <p align="center">
   <img src="Prototype%20Images/AI%20Adapitive%20Elevator.webp"
        alt="AI-Powered Adaptive Elevator Management System Prototype"
-       width="450">
+       width="200">
 </p>
 
 ## 🎥 Project Resources
