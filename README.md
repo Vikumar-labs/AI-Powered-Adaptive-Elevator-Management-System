@@ -2,10 +2,10 @@
 # AI-Powered Adaptive Elevator Management System
 An intelligent elevator management prototype that combines computer vision, embedded systems and motor control to verify passenger presence and improve elevator allocation in multi-floor buildings.
 
-<p align="center">
+<p align="left">
   <img src="Prototype%20Images/AI%20Adapitive%20Elevator.webp"
        alt="AI-Powered Adaptive Elevator Management System Prototype"
-       width="200">
+       width="300">
 </p>
 
 ## 🎥 Project Resources
